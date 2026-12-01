@@ -68,13 +68,13 @@ The Power Supply should be 5V 2A, or higher current.
   
 3) Download and explore the following codes (in the order provided):
 
-   - [Test shapes]
+   - [Test shapes](https://github.com/kingston-hackSpace/LED_Matrix/blob/main/testshapes_16x32.ino)
   
-   - [Test colours]
+   - [Test colours](https://github.com/kingston-hackSpace/LED_Matrix/blob/main/testcolors_16x32.ino)
   
-   - [Scroll test]
+   - [Scroll test](https://github.com/kingston-hackSpace/LED_Matrix/blob/main/scrolltext_16x32.ino)
   
-   - [Plasma animation]
+   - [Plasma animation](https://github.com/kingston-hackSpace/LED_Matrix/blob/main/plasma_16x32.ino)
 
 
 -----------
