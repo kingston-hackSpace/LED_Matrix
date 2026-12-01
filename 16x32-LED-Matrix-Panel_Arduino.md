@@ -30,13 +30,17 @@ At hackSpace, we have the **16x32 LED Matrix**:
 
 2) Identify the MATRIX's INPUT pin slot, see image above. Be careful! We will use INPUT (not OUTPUT).
 
-<img src="Matrix_inputPin.jpg" width="200">
+<img src="Matrix_inputPin.jpg" width="300">
 
-4) Hook up the IDC connector into the MATRIX's INPUT slot, as in the image below.
+3) Hook up the IDC connector into the MATRIX's INPUT slot, as in the image below.
 
 
 
-3) 
+4) Using jumper wires, follow the wiring connections (between the Arduino MEGA and IDC connector)as in the images below.
+
+<img src="MATRIX_IDC-connector_wiring.png" width="500">
+
+<img src="MATRIX_ArduinoWiring.png" width="500">
 
 - Finally, Power the Matrix using the provided Power Supply. 
 
