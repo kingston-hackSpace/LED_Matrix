@@ -39,9 +39,7 @@ The Power Supply should be 5V 2A, or higher current.
 
 3) Using jumper wires, follow the wiring connections (between the Arduino MEGA and IDC connector)as in the images below.
 
-<img src="connector_jumpers.jpg" width="400"> <img src="MATRIX_ArduinoWiring.png" width="500">
-
-<img src="MATRIX_IDC-connector_wiring.png" width="500">
+<img src="connector_jumpers.jpg" width="400"> <img src="MATRIX_connector_mega.png" width="500">
 
 4) Identify the MATRIX's INPUT pin slot, see image below. Be careful! We will use INPUT (not OUTPUT).
 
@@ -68,9 +66,15 @@ The Power Supply should be 5V 2A, or higher current.
 
     - At the search box, type : ***RGB Matrix Panel***, download the option developed ***by Adafruit***. Select: Download all, and wait until ir gets installed.
   
-3) Try the libraries examples:
+3) Download and explore the following codes (in the order provided):
 
-   - At the top Arduino IDE menu, navegate as follows: File > Examples > RGBMatrixPanel
+   - [Test shapes]
+  
+   - [Test colours]
+  
+   - [Scroll test]
+  
+   - [Plasma animation]
 
 
 -----------
