@@ -13,13 +13,18 @@ At hackSpace, we have the **16x32 LED Matrix**:
 
 - 16x32 LED Matrix
 
-- Power Supply (use only the one provided with the KIT)
+- Power Supply 5V 2.4A (use only the one provided with the KIT)
 
 - Power connector (provided with the KIT)
 
 - IDC connector (provided with the KIT)
 
 - Arduino MEGA (Arduino UNO doesn't have enough capacity)
+
+-----------
+## WARNING! POWERING THE MATRIX
+
+The Power Supply should be 5V 2A, or higher current. 
 
 -----------
 ## WIRING
@@ -49,6 +54,23 @@ At hackSpace, we have the **16x32 LED Matrix**:
 6) Finally, Power the Matrix using the provided Power Supply.
 
   <img src="Matrix_PowerSupply.jpg" width="400">
+
+-----------
+## CODE and INSTRUCTIONS
+
+1) Plug the Arduino Mega to your computer and open Arduino IDE
+
+2) Installing libraries:
+
+    - Open the **Library Manager Panel**, located at the left side of your Arduino IDE (it looks like a group of books)
+
+    - At the search box, type : ***Adafruit GFX Library***, download the option developed ***by Adafruit***. Select: Download all, and wait until ir gets installed. 
+
+    - At the search box, type : ***RGB Matrix Panel***, download the option developed ***by Adafruit***. Select: Download all, and wait until ir gets installed.
+  
+3) Try the libraries examples:
+
+   - At the top Arduino IDE menu, navegate as follows: File > Examples > RGBMatrixPanel
 
 
 -----------
