@@ -1,10 +1,12 @@
-# 16x32 LED Matrix.md
+# 16x32 LED Matrix for Arduino Mega
 
 <img src="RGB_LED_Panel_Matrix_Tutorial_32x64.jpg" width="600">
 
-LED Matrices come in many sizes. At hackSpace, we have the **16x32 LED Matrix**:
+LED Matrices come in many sizes. 
 
-- 2048 pixels (6144 total LEDs!) 32x64 pixel panel with 1:16 scan rate measuring 5x10"
+At hackSpace, we have the **16x32 LED Matrix**:
+
+- 2048 pixels (6144 total LEDs) 32x64 pixel panel with 1:16 scan rate measuring 5x10"
 
 -----------
 ## HARDWARE
@@ -13,18 +15,28 @@ LED Matrices come in many sizes. At hackSpace, we have the **16x32 LED Matrix**:
 
 - Power Supply (use only the one provided with the KIT)
 
+- Power connector (provided with the KIT)
+
+- IDC connector (provided with the KIT)
+
 - Arduino MEGA (Arduino UNO doesn't have enough capacity)
 
 -----------
 ## WIRING
 
-<img src="Matrix_powerPin.jpg" width="500"> <img src="Matrix_powerCable.png" width="500">
+1) Plug ***the Matrix Power cable*** into the ***Matrix Power slot***. See images below:
+    
+<img src="Matrix_powerPin.jpg" width="200"> <img src="Matrix_powerCable.png" width="200">
 
-- Plug the Matrix Power cable into the Matrix Power slot. See images above.
+2) Identify the MATRIX's INPUT pin slot, see image above. Be careful! We will use INPUT (not OUTPUT).
 
-<img src="Matrix_inputPin.jpg" width="600">
+<img src="Matrix_inputPin.jpg" width="200">
 
-- Find the INPUT slot as in the image above.
+4) Hook up the IDC connector into the MATRIX's INPUT slot, as in the image below.
+
+
+
+3) 
 
 - Finally, Power the Matrix using the provided Power Supply. 
 
